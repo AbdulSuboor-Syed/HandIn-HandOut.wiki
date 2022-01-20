@@ -1,3 +1,9 @@
-1/18/2022:<br>
+Thursday, January 20 , 2022:<br>
+I have scheduled a meeting from 2:00 PM - 3:50 PM where I have explained the team about the upcoming milestones, issues, modules and current position of the project.<br>
+I have then asked them to share there ideas and asked them if they are comfortable with the roles they have been assigned.<br>
+I explained the team to use the discussion forms on git and how the team will be communicate going forward and discussed about members schedule.<br>
+
+
+Tuesday, January 18, 2022:<br>
 Created a repo and added content to read me file and wiki page.<br>
 Created Issues and requirements and set milestones to each issue.<br>
