@@ -3,6 +3,8 @@ I have scheduled a meeting from 2:00 PM - 3:50 PM where I have explained the tea
 I have then asked them to share there ideas and asked them if they are comfortable with the roles they have been assigned.<br>
 I explained the team to use the discussion forms on git and how the team will be communicate going forward and discussed about members schedule.<br>
 
+Wednesday, January 19, 2022:<br>
+I have finished writing code for list all user and created a page for viewing all users. Need to debug some errors.
 
 Tuesday, January 18, 2022:<br>
 Created a repo and added content to read me file and wiki page.<br>
