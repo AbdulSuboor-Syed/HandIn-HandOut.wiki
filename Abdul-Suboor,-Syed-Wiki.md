@@ -1,11 +1,18 @@
-Thursday, January 20 , 2022:<br>
+****Monday, January 24 , 2022:****<br>
+I have scheduled a meeting from 11:00 AM - 12:00 PM where I have talked about the schedule and possible modules the team can finish. Everyone showed concern about the requirement that needs to be fulfilled in the time allotted . So the team decided that maybe should consider downsizing the scope. 
+
+
+****Friday, January 21 , 2022:****<br>
+Finished fixing bugs for list all users.
+
+****Thursday, January 20 , 2022:****<br>
 I have scheduled a meeting from 2:00 PM - 3:50 PM where I have explained the team about the upcoming milestones, issues, modules and current position of the project.<br>
 I have then asked them to share there ideas and asked them if they are comfortable with the roles they have been assigned.<br>
 I explained the team to use the discussion forms on git and how the team will be communicate going forward and discussed about members schedule.<br>
 
-Wednesday, January 19, 2022:<br>
+****Wednesday, January 19, 2022:****<br>
 I have finished writing code for list all user and created a page for viewing all users. Need to debug some errors.
 
-Tuesday, January 18, 2022:<br>
+****Tuesday, January 18, 2022:****<br>
 Created a repo and added content to read me file and wiki page.<br>
 Created Issues and requirements and set milestones to each issue.<br>
