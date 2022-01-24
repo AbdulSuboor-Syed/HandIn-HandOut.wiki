@@ -1,6 +1,8 @@
 ****Monday, January 24 , 2022:****<br>
 I have scheduled a meeting from 11:00 AM - 12:00 PM where I have talked about the schedule and possible modules the team can finish. Everyone showed concern about the requirement that needs to be fulfilled in the time allotted . So the team decided that maybe should consider downsizing the scope. 
 
+Updated the issue for list all users and displayed the requirements.
+
 
 ****Friday, January 21 , 2022:****<br>
 Finished fixing bugs for list all users.
