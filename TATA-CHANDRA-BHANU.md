@@ -1,5 +1,10 @@
+Monday, January 24, 2022:
+I have attended the meeting from 11 am to 12 am I talked about possible animation and styles that could be included in the project.<br>
+I have been assigned to do more research on styling the pages. I have shown my concern on the project timeline along with other members.<br>
+
+
 Thursday, January 20th, 2022:
-I attended the meeting from 2:00 pm to 3:50 pm. 
-I have created my wiki page. 
-I will be working as a front-end developer for the project.
-I have researched some animations that could be incorporated later in the project.
+I attended the meeting from 2:00 pm to 3:50 pm. <br>
+I have created my wiki page. <br>
+I will be working as a front-end developer for the project.<br>
+I have researched some animations that could be incorporated later in the project.<br>
