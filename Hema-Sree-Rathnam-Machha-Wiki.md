@@ -1,4 +1,5 @@
-### 01/27/2022
+### 01/26/2022
+Debugging of EditUserModule was done along with Suboor.
 
 ### 01/25/2022
 I have worked on EditUserModule along with Suboor.
