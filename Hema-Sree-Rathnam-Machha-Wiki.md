@@ -1,8 +1,9 @@
 ### 01/27/2022
 
+### 01/25/2022
+I have worked on EditUserModule along with Suboor.
 
-
-### 01/23/2022
+### 01/24/2022
 I joined the meeting which was scheduled from 11:00 AM to 12:00 PM where I talked about the project outcome and the modules in the project. The possibilities of completing the project in the given timeline.
 
 ### 01/20/2022 
