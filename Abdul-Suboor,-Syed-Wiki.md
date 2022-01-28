@@ -1,4 +1,9 @@
+****Wednesday , January 27 ,2022:****<br>
+I have overseen the Deployment of the application and tested the module.
 
+****Wednesday , January 26 ,2022:****<br>
+I have worked with Hema Sree to debug the edit user module. 
+Data is successfully retrieved and is editable.
 
 ****Tuesday , January 25 ,2022:****<br>
 I worked on edit user module with Hema Sree.<br>
