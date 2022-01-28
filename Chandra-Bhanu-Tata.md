@@ -1,3 +1,10 @@
+Wednesday, January 26, 2022:<br>
+I have worked on forms and layout positions with himaja parachuri.<br>
+
+Tuesday, January 25, 2022:<br>
+I have worked with himaja parachuri on front-end pages. we both are discussed editing user layout with suboor abdul.<br>
+
+
 Monday, January 24, 2022:<br>
 I have attended the meeting from 11 am to 12 am I talked about possible animation and styles that could be included in the project.<br>
 I have been assigned to do more research on styling the pages. I have shown my concern on the project timeline along with other members.<br>
