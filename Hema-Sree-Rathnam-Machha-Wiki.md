@@ -1,3 +1,6 @@
+### 01/27/2022
+Deployed the module and made sure it was working on all systems as expected.
+
 ### 01/26/2022
 Debugging of EditUserModule was done along with Suboor.
 
