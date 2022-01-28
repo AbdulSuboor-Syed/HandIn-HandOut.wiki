@@ -1,10 +1,28 @@
-Monday, January 24, 2022:<br>
+**Thursday, January 27, 2022:<br>**
+Discussed the plan to test edit user module with abdul suboor.<br>
+
+
+
+**Wednesday, January 26, 2022:<br>**
+I worked on forms and layout positions with chandra bhanu.<br>
+
+
+
+**Tuesday, January 25, 2022:<br>**
+I discussed with Chandra bhanu and worked with him on front end pages.<br>
+We both discussed edit user layout with abdul suboor.<br>
+I tested the issues: All the list users is working.<br>
+Edit and Delete button is redirecting from the link.<br>
+
+
+
+**Monday, January 24, 2022:<br>**
 I attended a meeting with my team members from 11AM to 12PM where we had the discussion about the project scope, testing and timeframe to finish the project.<br>
 I showed the concerns about the modules that have to be finished.
 
 
 
-Thursday, January 20, 2022:<br>
+**Thursday, January 20, 2022:<br>**
 I attended a meeting with all my team members from 2pm to 3:50pm today and discussed about the project, shared some ideas among each other.<br>
 I have been assigned with the testing part, user testing is required in the project.<br>
 I will be testing the issues for the application and write the reports.<br>
@@ -14,5 +32,5 @@ I will be researching unit testing and other tools to incorporate testing effect
 
 
 
-Tuesday, January 18, 2022:<br>
+**Tuesday, January 18, 2022:<br>**
 Created my Wiki page 
