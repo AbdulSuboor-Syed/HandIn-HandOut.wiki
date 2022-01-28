@@ -1,3 +1,6 @@
+Thursday, January 27, 2022:<br>
+Deployed edit user module. 
+
 Wednesday, January 26, 2022:<br>
 I have worked on forms and layout positions with himaja parachuri.<br>
 
