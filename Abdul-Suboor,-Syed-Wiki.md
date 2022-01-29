@@ -1,3 +1,6 @@
+****Friday , January 28 ,2022:****<br>
+I worked on delete user module with Hema.<br>
+
 ****Thursday , January 27 ,2022:****<br>
 I have overseen the Deployment of the application and tested the module.<br>
 Planned testing for edit user module with himaja.
