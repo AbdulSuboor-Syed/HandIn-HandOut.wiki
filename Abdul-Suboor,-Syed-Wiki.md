@@ -1,3 +1,8 @@
+****Sunday , January 30 ,2022:****<br>
+I completed confirm delete user module.
+I also overseen the deployment of delete user and confirm delete user module.
+I changed the style of buttons. 
+
 ****Friday , January 28 ,2022:****<br>
 I worked on delete user module with Hema.<br>
 
