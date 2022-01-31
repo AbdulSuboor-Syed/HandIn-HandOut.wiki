@@ -1,3 +1,7 @@
+**Friday, January 28, 2022:<br>**
+I tested the delete user which is working successfully.<br>
+
+
 **Thursday, January 27, 2022:<br>**
 Discussed the plan to test edit user module with abdul suboor.<br>
 
