@@ -1,3 +1,13 @@
+****Tuesday , February 2,2022:****<br>
+I deployed Manage user roles module.
+
+****Tuesday , February 1,2022:****<br>
+I debugged some of the errors. 
+I talked with Chandra about the page layout for Manage user role.
+
+****Monday , January 31 ,2022:****<br>
+I worked with Hema on manage user role module.
+
 ****Sunday , January 30 ,2022:****<br>
 I completed confirm delete user module.
 I also overseen the deployment of delete user and confirm delete user module.
