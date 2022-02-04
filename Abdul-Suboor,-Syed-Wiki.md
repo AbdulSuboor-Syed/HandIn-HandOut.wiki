@@ -1,3 +1,6 @@
+****Friday , February 4,2022:****<br>
+I finished debugging and oversaw the deployment.
+
 ****Thursday , February 3,2022:****<br>
 I worked with Hema Manage user claims and worked with Chandra with the layout
 
