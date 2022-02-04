@@ -1,3 +1,10 @@
+**Wednesday, February 03, 2022:<br>**
+I tested the test case where admin clicks on delete it shows a span which says confirm delete and able to delete it.<br>
+
+**Tuesday, February 02, 2022:<br>**
+I worked on frontend page of manage user roles.<br>
+
+
 **Friday, January 28, 2022:<br>**
 I tested the delete user which is working successfully.<br>
 
