@@ -1,3 +1,6 @@
+****Thursday , February 3,2022:****<br>
+I worked with Hema Manage user claims and worked with Chandra with the layout
+
 ****Wednesday , February 2,2022:****<br>
 I deployed Manage user roles module.
 
