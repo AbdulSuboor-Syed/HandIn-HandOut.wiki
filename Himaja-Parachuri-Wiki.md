@@ -1,3 +1,11 @@
+**Monday, February 07, 2022:<br>**
+I completing testing and debugging the Manage user roles and Manage user claims issues.<br>
+
+**Tuesday, February 08, 2022:<br>**
+I tested the issues of claim based access with the admin role.<br>
+I tested how to deny access to non authorize users and also worked on the creating collaborators roles.<br>
+
+
 **Wednesday, February 03, 2022:<br>**
 I tested the test case where admin clicks on delete it shows a span which says confirm delete and able to delete it.<br>
 
