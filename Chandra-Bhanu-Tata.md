@@ -1,5 +1,11 @@
+Thursday, February 3, 2022:
+I worked on the page layout.
+
+Wednesday, February 2, 2022:
+I worked on the Manage user roles module.
+
 Tuesday, February 1, 2022:<br>
-I have discussed and worked page layout for the Manage user role with Suboor.
+I have discussed and worked on page layout for the Manage user role with Suboor.
 
 Thursday, January 27, 2022:<br>
 Deployed edit user module. <br>
