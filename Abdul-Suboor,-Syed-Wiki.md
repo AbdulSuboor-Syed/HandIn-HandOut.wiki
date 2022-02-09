@@ -1,3 +1,12 @@
+****Tuesday , February 8,2022:****<br>
+I and Hema completed the Create collaborator role.
+I and Chandra have worked on collaborator buttons and layouts.
+I also oversaw the deployment of all the modules.
+
+****Monday , February 7,2022:****<br>
+I and Hema completed the Deny access to non authorized users and claim based access. I and Chandra have worked on deny access page and claim based access. 
+
+
 ****Friday , February 4,2022:****<br>
 I finished debugging and oversaw the deployment Manage User Claim module.
 
