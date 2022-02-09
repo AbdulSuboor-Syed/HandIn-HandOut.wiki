@@ -1,4 +1,4 @@
-Tuesday, February 1, 2022:
+Tuesday, February 1, 2022:<br>
 I have discussed and worked page layout for the Manage user role with Suboor.
 
 Thursday, January 27, 2022:<br>
