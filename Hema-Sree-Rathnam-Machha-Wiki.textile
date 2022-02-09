@@ -1,35 +1,35 @@
-02/08/2022:
-Worked on creating a collaborator role with subhoor.
+Tuesday, February 08, 2022:
+Worked on creating collaborator roles.
 
-02/07/2022:
+Monday, February 07, 2022:
 Worked with subhoor on completion of denying access to non-authorized users and claim-based access.
 
-02/3/2022:
+Thursday, February 03, 2022:
 Worked with subhoor on managing user claims.
 
-01/31/2022
-I worked on managing the user role module with subhoor.
+Monday, January 31, 2022:
+I worked on managing the user role module.
 
-01/30/2022
-Helped Subhoor in the styling of the button.
+Sunday, January 30, 2022:
+Styling of the buttons was done as part of the UI presentation.
 
-01/28/2022
-I worked on the delete user module with subhoor.
+Friday, January 28, 2022:
+I worked on the delete user module.
 
-01/27/2022
+Thursday, January 27, 2022:
 Deployed the module and made sure it was working on all systems as expected.
 
-01/26/2022
+Wednesday, January 26, 2022:
 Debugging of EditUserModule was done along with Suboor.
 
-01/25/2022
+Tuesday, January 25, 2022:
 I have worked on EditUserModule along with Suboor.
 
-01/24/2022
+Monday, January 24, 2022:
 I joined the meeting which was scheduled from 11:00 AM to 12:00 PM where I talked about the project outcome and the modules in the project. The possibilities of completing the project in the given timeline.
 
-01/20/2022 
+Thursday, January 20, 2022:
 We had a meeting scheduled today in which I discussed the timelines of the project and the modules overview on which we are going to work further as a team.
 
-01/18/2022 
+Tuesday, January 18, 2022:
 Created my wiki page which would be used further to update the details.
