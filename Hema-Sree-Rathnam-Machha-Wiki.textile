@@ -1,5 +1,11 @@
+02/3/2022:
+Worked with subhoor on manage user claims.
+
 01/31/2022
 I worked on managing the user role module with subhoor.
+
+01/30/2022
+Helped Subhoor in the styling of the button.
 
 01/28/2022
 I worked on the delete user module with subhoor.
