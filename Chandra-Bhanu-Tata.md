@@ -1,7 +1,12 @@
-Thursday, February 3, 2022:
+Tuesday, February 9, 2022:<br>
+I worked on the collaborator buttons and layouts. <br>
+Monday, February 8, 2022:<br>
+I have worked on the deny access page and claim-based access.<br>
+
+Thursday, February 3, 2022:<br>
 I worked on the page layout.
 
-Wednesday, February 2, 2022:
+Wednesday, February 2, 2022:<br>
 I worked on the Manage user roles module.
 
 Tuesday, February 1, 2022:<br>
