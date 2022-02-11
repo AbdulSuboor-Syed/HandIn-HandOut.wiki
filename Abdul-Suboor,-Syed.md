@@ -1,3 +1,10 @@
+****Thursday , February 10,2022:****<br>
+I successfully deployed the website on azure.
+[Hosted Website](https://handinhandout.azurewebsites.net/)
+
+****Wednesday , February 9,2022:****<br>
+I worked on debugging on hosting the website on azure
+
 ****Tuesday , February 8,2022:****<br>
 Hema and I completed the Create collaborator role.
 Chandra and I have worked on collaborator buttons and layouts.
