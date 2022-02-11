@@ -1,7 +1,12 @@
-Tuesday, February 9, 2022:<br>
+Thursday, February 10, 2022:<br>
+https://github.com/HimajaParachuri/Handin-Handout-doc/commit/87322080bb812a4bc6a4a460d0b6990f45e5b285
+
+I worked on Html pages where I have added Team member details with roles. <br>
+
+Tuesday, February 8, 2022:<br>
 I worked on the collaborator buttons and layouts. <br>
 
-Monday, February 8, 2022:<br>
+Monday, February 7, 2022:<br>
 I have worked on the deny access page and claim-based access.<br>
 
 Thursday, February 3, 2022:<br>
