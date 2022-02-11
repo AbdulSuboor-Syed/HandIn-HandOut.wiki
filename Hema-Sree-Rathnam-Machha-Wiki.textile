@@ -1,8 +1,7 @@
 **Thursday, February 10, 2022:<br>**
 Had a meeting scheduled and worked on authorization on the catalog.I made changes to catalog layout.
 
-https://github.com/AbdulSuboor-Syed/HandIn-HandOut/commit/eda116717240bace2e245ac5f51c21c19fb35896
-
+"Commit Link":https://github.com/AbdulSuboor-Syed/HandIn-HandOut/commit/eda116717240bace2e245ac5f51c21c19fb35896
 
 **Tuesday, February 08, 2022:<br>**
 Worked on creating collaborator roles.
