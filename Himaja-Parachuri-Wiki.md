@@ -1,3 +1,7 @@
+**Friday, February 10, 2022:<br>**
+I attended a meeting with my team members and worked on the Html file for Handin-Handout-doc repository.
+[Commit Link](afbfe8a18b0afac97528d8a597dd8ac958bc7e47)
+
 **Tuesday, February 08, 2022:<br>**
 I tested the issues of claim based access with the admin role.<br>
 I tested how to deny access to non authorize users and also worked on the creating collaborators roles.<br>
