@@ -2,10 +2,10 @@
 Worked on creating collaborator roles.
 
 **Monday, February 07, 2022:<br>**
-Worked with subhoor on completion of denying access to non-authorized users and claim-based access.
+Worked with suboor on completion of denying access to non-authorized users and claim-based access.
 
 **Thursday, February 03, 2022:<br>**
-Worked with subhoor on managing user claims.
+Worked with suboor on managing user claims.
 
 **Monday, January 31, 2022:<br>**
 I worked on managing the user role module.
@@ -20,10 +20,10 @@ I worked on the delete user module.
 Deployed the module and made sure it was working on all systems as expected.
 
 **Wednesday, January 26, 2022:<br>**
-Debugging of EditUserModule was done along with Suboor.
+Debugging of EditUserModule was done along with suboor.
 
 **Tuesday, January 25, 2022:<br>**
-I have worked on EditUserModule along with Suboor.
+I have worked on EditUserModule along with suboor.
 
 **Monday, January 24, 2022:<br>**
 I joined the meeting which was scheduled from 11:00 AM to 12:00 PM where I talked about the project outcome and the modules in the project. The possibilities of completing the project in the given timeline.
