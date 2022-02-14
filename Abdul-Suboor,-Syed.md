@@ -1,3 +1,6 @@
+****Friday , February 11,2022:****<br>
+Removed all unlicensed images from the hosted website.
+
 ****Thursday , February 10,2022:****<br>
 I successfully deployed the website on azure.
 [Hosted Website](https://handinhandout.azurewebsites.net/)
