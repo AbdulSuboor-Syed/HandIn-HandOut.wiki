@@ -1,3 +1,8 @@
+****Sunday , February 13,2022:****<br>
+[Article on Github login using auth0](https://www.aspnetmonsters.com/2016/04/github-authentication-asp-net-core/)<br>
+[YouTube video about auth0 login](https://www.youtube.com/watch?v=TsH3BzIPzeU&ab_channel=OlePetterDahlmann)<br>
+
+
 ****Friday , February 11,2022:****<br>
 Removed all unlicensed images from the hosted website.
 
