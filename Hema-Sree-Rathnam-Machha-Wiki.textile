@@ -1,3 +1,8 @@
+**Thursday, Thursday 17,2022:<br>**
+Worked on generating the doc files for the project we use the DocFx NuGet package and follow the link but still need to figure out a few things which I am working on.
+
+"Link":https://dotnet.github.io/docfx/tutorial/walkthrough/walkthrough_create_a_docfx_project.html
+
 **Tuesday , Tuesday 15,2022:<br>**
 "Auth0":https://www.youtube.com/watch?v=CZIxU9heXYg
 
@@ -5,7 +10,7 @@
 Checked for unlicensed images from the hosted website.
 
 **Thursday, February 10, 2022:<br>**
-Had a meeting scheduled and worked on authorization on the catalog.I made changes to the catalog layout.
+Had a meeting scheduled and worked on authorization on the catalog .I made changes to the catalog layout.
 
 "Commit Link":https://github.com/AbdulSuboor-Syed/HandIn-HandOut/commit/eda116717240bace2e245ac5f51c21c19fb35896
 
