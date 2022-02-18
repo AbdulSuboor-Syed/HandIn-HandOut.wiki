@@ -1,3 +1,6 @@
+Wednesday, February 16, 2022:<br>
+I am working on sell book layout (image searching with license).
+
 Thursday, February 10, 2022:<br>
 https://github.com/HimajaParachuri/Handin-Handout-doc/commit/87322080bb812a4bc6a4a460d0b6990f45e5b285
 
