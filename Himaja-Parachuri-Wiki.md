@@ -1,6 +1,21 @@
+**Friday , February 18,2022:<br>**
+I worked on solarCloud with suboor.<br>
+
+**Thursday , February 17,2022:<br>**
+I started working on GitHub Actions with suboor and added google analytics.<br>
+
+**Wednesday , February 16,2022:<br>**
+I started working on code documentation by using DocFx.<br>
+
+**Tuesday , February 15,2022:<br>**
+I added some bootstrap codes for AboutUs page.<br>
+
+**Monday , February 14,2022:<br>**
+I tried editing the aboutus page layout by adding images and description.<br>
+
 **Friday, February 10, 2022:<br>**
 I attended a meeting with my team members and worked on the Html file for Handin-Handout-doc repository.
-[Commit Link](afbfe8a18b0afac97528d8a597dd8ac958bc7e47)
+[Commit Link](afbfe8a18b0afac97528d8a597dd8ac958bc7e47)<br>
 
 **Tuesday, February 08, 2022:<br>**
 I tested the issues of claim based access with the admin role.<br>
@@ -9,7 +24,6 @@ I tested how to deny access to non authorize users and also worked on the creati
 
 **Monday, February 07, 2022:<br>**
 I completing testing and debugging the Manage user roles and Manage user claims issues.<br>
-
 
 
 **Wednesday, February 03, 2022:<br>**
