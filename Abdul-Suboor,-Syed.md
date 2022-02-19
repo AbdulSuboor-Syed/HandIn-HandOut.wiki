@@ -1,3 +1,22 @@
+****Friday , February 18,2022:****<br>
+Tried to incorporate Sonar cloud with Himaja.<br>
+Tried to incorporate Auth0 with Hema Sree.<br> 
+Discussed layout of About Us page and Sell books page.<br>
+
+
+****Thursday , February 17,2022:****<br>
+Tried to incorporate GitHub Actions with Himaja<br> 
+Tried to incorporate Auth0 authentication with Hema Sree<br>
+
+****Wednesday , February 16,2022:****<br>
+Tried to incorporate GitHub Actions with Himaja<br> 
+
+****Tuesday , February 15,2022:****<br>
+Discussed design plans for About Us page and Sell Books page
+
+****Monday , February 14,2022:****<br>
+Created About Us page and Sell Books Page and assigned designing to Chandra Banu Tata <br>
+
 ****Sunday , February 13,2022:****<br>
 [Article on Github login using auth0](https://www.aspnetmonsters.com/2016/04/github-authentication-asp-net-core/)<br>
 [YouTube video about auth0 login](https://www.youtube.com/watch?v=TsH3BzIPzeU&ab_channel=OlePetterDahlmann)<br>
