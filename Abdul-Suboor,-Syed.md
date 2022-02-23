@@ -1,3 +1,10 @@
+****Tuesday , February 22,2022:****<br>
+Tried to incorporate GitHub authentication with Hema Sree.
+
+****Monday , February 21,2022:****<br>
+Tried to incorporate GitHub authentication with Hema Sree.
+ 
+
 ****Friday , February 18,2022:****<br>
 Tried to incorporate Sonar cloud with Himaja.<br>
 Tried to incorporate Auth0 with Hema Sree.<br> 
