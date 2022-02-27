@@ -1,5 +1,8 @@
+**Monday , February 21&22, 2022:<br>**
+Tried GitHub authentication with suboor
+
 **Thursday, Thursday 17,2022:<br>**
-Worked on generating the doc files for the project we use the DocFx NuGet package and follow the link but still need to figure out a few things which I am working on.
+Worked on generating the doc files for the project by following the link but still need to figure out a few things which I am working on.
 
 "Link":https://dotnet.github.io/docfx/tutorial/walkthrough/walkthrough_create_a_docfx_project.html
 
