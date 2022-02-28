@@ -1,16 +1,31 @@
-**Friday , February 18,2022:<br>**
-I worked on solarCloud with suboor.<br>
+**Friday, February 25, 2022:<br>**
+I workd on initial unit test cases and result reports in github actions.<br>
 
-**Thursday , February 17,2022:<br>**
+**Thursday, February 24, 2022:<br>**
+I worked on unit testing for the project.<br>
+
+**wednesday, February 23, 2022:<br>**
+I worked on Synk for testing the code for security vulnerabilities.<br>
+
+**Tuesday, February 22, 2022:<br>**
+I on Codacy for code coverage.<br>
+
+**Monday, February 21, 2022:<br>**
+I have learned about the GitHub Authentication.<br>
+
+**Friday, February 18, 2022:<br>**
+I worked on SonarCloud with suboor.<br>
+
+**Thursday, February 17, 2022:<br>**
 I started working on GitHub Actions with suboor and added google analytics.<br>
 
-**Wednesday , February 16,2022:<br>**
+**Wednesday, February 16, 2022:<br>**
 I started working on code documentation by using DocFx.<br>
 
-**Tuesday , February 15,2022:<br>**
+**Tuesday, February 15, 2022:<br>**
 I added some bootstrap codes for AboutUs page.<br>
 
-**Monday , February 14,2022:<br>**
+**Monday, February 14, 2022:<br>**
 I tried editing the aboutus page layout by adding images and description.<br>
 
 **Friday, February 10, 2022:<br>**
