@@ -1,3 +1,21 @@
+****Tuesday , March 1,2022:****<br>
+Finished writing documentation for build/run/ configuration for authentication
+
+****Monday , February 28,2022:****<br>
+Writing documentation for the project. 
+
+****Saturday , February 26,2022:****<br>
+Deployed GitHub authentication on hosted website.
+
+****Friday , February 25,2022:****<br>
+Resolved bugs for GitHub Authentication
+
+****Thursday , February 24,2022:****<br>
+Successfully incorporated GitHub authentication and resolving bugs 
+
+****Wednesday , February 23,2022:****<br>
+Tried to incorporate GitHub authentication with Hema Sree.
+
 ****Tuesday , February 22,2022:****<br>
 Tried to incorporate GitHub authentication with Hema Sree.
 
