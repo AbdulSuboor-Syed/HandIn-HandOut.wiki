@@ -1,5 +1,46 @@
+Tuesday , March 1,2022:<br>
+Finished writing documentation for build/run/ configuration for authentication
+
+Monday , February 28,2022:<br>
+Writing documentation for the project. 
+
+Saturday , February 26,2022:<br>
+Deployed GitHub authentication on hosted website with Suboor
+
+Friday , February 25,2022:<br>
+Resolved bugs for GitHub Authentication with Suboor.
+
+Thursday , February 24,2022:<br>
+Successfully incorporated GitHub authentication and resolving bugs with Suboor.
+
+
+Tuesday , February 22,2022:<br>
+Team, Tried to incorporate GitHub authentication
+
+Monday , February 21,2022:<br>
+Team, Tried to incorporate GitHub authentication.
+ 
+
+Friday , February 18,2022:<br>
+team, Tried to incorporate Sonar cloud.<br>
+team, to incorporate Auth0.<br> 
+
+Thursday , February 17,2022:<br>
+Team, tried to incorporate GitHub Actions.<br> 
+Team, tried to incorporate Auth0 authentication.<br>
+
+
 Wednesday, February 16, 2022:<br>
 I am working on sell book layout (image searching with license).
+
+Tuesday , February 15,2022:<br>
+worked design plans for About Us page and Sell Books page with suboor
+
+Monday , February 14,2022:<br>
+Created About Us page and Sell Books Page with the help of suboor, took some designing suggestions from him.<br>
+
+Friday , February 11,2022:<br>
+Removed all unlicensed images from the hosted website.
 
 Thursday, February 10, 2022:<br>
 https://github.com/HimajaParachuri/Handin-Handout-doc/commit/87322080bb812a4bc6a4a460d0b6990f45e5b285
