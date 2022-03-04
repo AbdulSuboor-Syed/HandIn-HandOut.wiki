@@ -1,3 +1,10 @@
+****Wednesday , March 3,2022:****<br>
+Completed Beta Release V 1.0.0
+
+****Wednesday , March 2,2022:****<br>
+Tried to incorporate Swagger. I have discovered that this project uses many frameworks which are pre defined and does not consist of user defined API for swagger to test API requests.<br>
+
+
 ****Tuesday , March 1,2022:****<br>
 Finished writing documentation for build/run/ configuration for authentication
 
