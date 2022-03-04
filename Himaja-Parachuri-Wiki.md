@@ -2,7 +2,7 @@
 I contributed in the Documentation part.<br>
 
 **Friday, February 25, 2022:<br>**
-I workd on initial unit test cases and result reports in github actions.<br>
+I worked on initial unit test cases and result reports in github actions.<br>
 
 **Thursday, February 24, 2022:<br>**
 I worked on unit testing for the project.<br>
