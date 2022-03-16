@@ -1,3 +1,9 @@
+****Tuesday , March 15,2022:****<br>
+Successfully added Docfx locally
+
+****Monday , March 14,2022:****<br>
+Trying Docfx to create code documentations & API documentations.
+
 ****Wednesday , March 3,2022:****<br>
 Completed Beta Release V 1.0.0
 
