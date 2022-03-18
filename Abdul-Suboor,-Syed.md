@@ -1,3 +1,10 @@
+****Thursday , March 17,2022:****<br>
+Completed About us page and Sell books page and added them to the navigation page.<br>
+Delete books is incorporated and  confirm delete message as well.
+
+****Wednesday , March 16,2022:****<br>
+Started working on About Us page and Sell Books
+
 ****Tuesday , March 15,2022:****<br>
 Successfully added Docfx locally
 
