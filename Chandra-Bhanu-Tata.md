@@ -1,3 +1,24 @@
+Monday, March 22, 2022:<br>
+We had a team meeting about the project progress.<br>
+
+Thursday, March 17, 2022:<br>
+Testing is done for the pages for the delete books.<br>
+
+Wednesday, March 16, 2022:<br>
+Working on frontend pages.<br>
+
+Tuesday, March 15, 2022:<br>
+Locally added Docfx successfully.<br>
+
+Monday, March 14, 2022:<br>
+Worked on creating Docfx to create code documentations.<br>
+
+Thursday, March 03, 2022:<br>
+Completed Beta Release V 1.0.0.<br>
+
+Wednesday, March 02, 2022:<br>
+Worked on API requests.<br>
+
 Tuesday , March 1,2022:<br>
 Finished writing documentation for build/run/ configuration for authentication
 
@@ -5,20 +26,20 @@ Monday , February 28,2022:<br>
 Writing documentation for the project. 
 
 Saturday , February 26,2022:<br>
-Deployed GitHub authentication on hosted website with Suboor
+Deployed GitHub authentication on a hosted website with Suboor
 
 Friday , February 25,2022:<br>
 Resolved bugs for GitHub Authentication with Suboor.
 
-Thursday , February 24,2022:<br>
-Successfully incorporated GitHub authentication and resolving bugs with Suboor.
+Thursday, February 24, 2022:<br>
+Successfully incorporated GitHub authentication and resolved bugs with Suboor.
 
 
 Tuesday , February 22,2022:<br>
-Team, Tried to incorporate GitHub authentication
+The team, Tried to incorporate GitHub authentication
 
 Monday , February 21,2022:<br>
-Team, Tried to incorporate GitHub authentication.
+The team, Tried to incorporate GitHub authentication.
  
 
 Friday , February 18,2022:<br>
