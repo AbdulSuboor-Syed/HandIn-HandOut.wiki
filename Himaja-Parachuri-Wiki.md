@@ -1,3 +1,24 @@
+**Monday, March 22, 2022:<br>**
+We had a team meeting about the project progress.<br>
+
+**Thursday, March 17, 2022:<br>**
+Testing done for the pages for the delete books.<br>
+
+**Wednesday, March 16, 2022:<br>**
+Working on frontend pages.<br>
+
+**Tuesday, March 15, 2022:<br>**
+Locally added Docfx successfully.<br>
+
+**Monday, March 14, 2022:<br>**
+Worked on creating Docfx to create code documentations.<br>
+
+**Thursday, March 03, 2022:<br>**
+Completed Beta Release V 1.0.0.<br>
+
+**Wednesday, March 02, 2022:<br>**
+Worked on API requests.<br>
+
 **Tuesday, March 01, 2022:<br>**
 I contributed in the Documentation part.<br>
 
