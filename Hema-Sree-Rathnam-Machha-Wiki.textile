@@ -1,3 +1,18 @@
+**Tuesday, March 22, 2022:<br>**o
+Had a progress meeting and discussed upcoming tasks.
+
+**Wednesday, March 16, 2022:<br>**
+Styled About Us page and Sell Books
+
+**Monday , March 14,2022:<br>**
+Tried Docfx to create code & API documentation.
+
+**Wednesday , March 3,2022:<br>**
+Completed Beta Release V 1.0.0
+
+**Tuesday , March 1,2022:<br>**
+Helped in writing documentation for authentication.
+
 **Monday , February 28,2022:<br>**
 Working on the documentation part.
 
@@ -5,7 +20,7 @@ Working on the documentation part.
 Helped in resolving GitHub Authentication bug.
 
 **Monday , February 21&22, 2022:<br>**
-Tried GitHub authentication with suboor
+Tried GitHub authentication with suboor.
 
 **Thursday, Thursday 17,2022:<br>**
 Worked on generating the doc files for the project by following the link but still need to figure out a few things which I am working on.
