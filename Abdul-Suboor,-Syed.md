@@ -1,3 +1,33 @@
+****Friday , April 1,2022:****<br>
+Tagged final release
+
+****Thursday , March 31,2022:****<br>
+Added Code documentation, links and changed page layouts 
+
+****Wednesday , March 30,2022:****<br>
+Updated Readme file
+
+****Tuesday , March 29,2022:****<br>
+Added pages to the project.
+
+****Saturday , March 26,2022:****<br>
+Helped Tata with page styling
+
+****Wednesday , March 24,2022:****<br>
+Helped Tata with page styling
+
+****Wednesday , March 23,2022:****<br>
+Helped HemaSree and Tata with page styling.
+
+****Tuesday , March 22,2022:****<br>
+Helped HemaSree with page styling.
+
+****Monday , March 21,2022:****<br>
+Worked on docfx and code documentation repository
+
+****Friday , March 18,2022:****<br>
+Configured pages for Docfx and made changes to layout
+
 ****Thursday , March 17,2022:****<br>
 Completed About us page and Sell books page and added them to the navigation page.<br>
 Delete books is incorporated and  confirm delete message as well.
