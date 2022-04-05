@@ -1,4 +1,22 @@
-**Monday, March 22, 2022:<br>**
+**Friday, April 01, 2022:<br>**
+I tried doing unit testing on sample project.<br>
+
+**Wednesday, March 31, 2022:<br>**
+Worked on unit testing.<br>
+
+**Tuesday, March 29, 2022:<br>**
+Started working on unit testing for the individual code units.<br>
+
+**Monday, March 28, 2022:<br>**
+Tried to do and learn about the unit testing.<br>
+
+**Thursday, March 24, 2022:<br>**
+Worked on user testing.<br>
+
+**Wednesday, March 23, 2022:<br>**
+Worked on the testing part for the login pages.<br>
+
+**Monday, March 21, 2022:<br>**
 We had a team meeting about the project progress.<br>
 
 **Thursday, March 17, 2022:<br>**
