@@ -1,26 +1,44 @@
-Monday, March 22, 2022:<br>
-We had a team meeting about the project progress.<br>
+Tuesday, March 30, 2022:<br>
+Made changes to the About us page.
 
-Thursday, March 17, 2022:<br>
-Testing is done for the pages for the delete books.<br>
+Sunday, March 28, 2022:<br>
+Added some more videos on the Welcome page.
+
+Saturday, March 27, 2022:<br>
+Added videos to the welcome page and made changes accordingly.
+
+Friday, March 26, 2022:<br>
+Updated readme and Aboutus page.
+
+Thursday, March 25, 2022:<br>
+changes in the Welcome Page.
+
+Wednesday, March 24, 2022:<br>
+Done with some changes in the sell books page.
+
+Tuesday, March 23, 2022:<br>
+made some changes in create the book page.
+
+Monday, March 22, 2022:<br>
+We had a team meeting about the project progress. And have added the sellbooks page.<br>
 
 Wednesday, March 16, 2022:<br>
 Working on frontend pages.<br>
 
 Tuesday, March 15, 2022:<br>
-Locally added Docfx successfully.<br>
+Locally added Docfx successfully with himaja.<br>
 
 Monday, March 14, 2022:<br>
-Worked on creating Docfx to create code documentations.<br>
+Worked on creating Docfx to create code documentations with himaja.<br>
 
 Thursday, March 03, 2022:<br>
 Completed Beta Release V 1.0.0.<br>
 
 Wednesday, March 02, 2022:<br>
-Worked on API requests.<br>
+Worked on API requests with suboor and himaja.<br>
 
 Tuesday , March 1,2022:<br>
-Finished writing documentation for build/run/ configuration for authentication
+Finished writing documentation for build/run/ configuration for authentication with himaja.
 
 Monday , February 28,2022:<br>
 Writing documentation for the project. 
